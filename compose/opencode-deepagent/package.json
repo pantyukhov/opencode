@@ -1,0 +1,15 @@
+{
+  "name": "opencode-deepagent-shim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run shim.ts",
+    "start:deepagent": "AGENT_MODE=deepagent bun run shim.ts"
+  },
+  "dependencies": {
+    "deepagents": "^1.10.2",
+    "@langchain/openai": "^1.4.7",
+    "@langchain/core": "^1.1.44",
+    "zod": "^4.3.6"
+  }
+}
